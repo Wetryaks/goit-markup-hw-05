@@ -532,16 +532,27 @@
             </li>
           </ul>
         </div>
+        <div class="subscribe-box">
+          <p class="subscribe-text">Subscribe</p>
+          <form class="subscribe-form">
+            <label>
+              <input
+                type="email"
+                name="user_email"
+                placeholder="E-mail"
+                class="subscribe-input"
+              />
+            </label>
+            <button type="submit" class="subscribe-button">
+              Subscribe
+              <svg class="icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-send"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
       </div>
     </footer>
-    <!-- <div class="bacdrop is-open">
-      <div class="modal">
-        <button type="button" class="modal-close">
-          <svg class="close-cross" width="16" height="16">
-            <use href="./images/icons.svg#icon-cross"></use>
-          </svg>
-      </div>
-    </div> -->
     <div class="backdrop is-open">
       <div class="modal">
         <button type="button" class="modal-close">
@@ -549,11 +560,8 @@
             <use href="./images/icons.svg#icon-cross"></use>
           </svg>
         </button>
-
         <p class="modal-title">Leave your contacts and we will call you back</p>
-
         <form class="modal-form">
-          <!-- Name -->
           <div class="form-field">
             <label for="user-name">Name</label>
             <div class="input-wrapper">
@@ -563,8 +571,6 @@
               </svg>
             </div>
           </div>
-
-          <!-- Phone -->
           <div class="form-field">
             <label for="user-phone">Phone</label>
             <div class="input-wrapper">
@@ -574,8 +580,6 @@
               </svg>
             </div>
           </div>
-
-          <!-- Email -->
           <div class="form-field">
             <label for="user-email">Email</label>
             <div class="input-wrapper">
@@ -585,8 +589,6 @@
               </svg>
             </div>
           </div>
-
-          <!-- Comment -->
           <div class="form-field">
             <label for="user-comment">Comment</label>
             <textarea
@@ -595,22 +597,19 @@
               placeholder="Text input"
             ></textarea>
           </div>
-
-          <!-- Checkbox -->
           <div class="form-checkbox">
-            <input type="checkbox" id="user-privacy" name="user-privacy" />
-            <label for="user-privacy">
-              <span class="checkbox">
-                <svg width="10" height="8" class="checkbox-icon">
+            <label class="policy-label">
+              <input type="checkbox" class="policy-checkbox" />
+              <span class="policy-icon">
+                <svg width="10" height="8">
                   <use href="./images/icons.svg#icon-wink"></use>
                 </svg>
               </span>
               I accept the terms and conditions of the
-              <a class="privacy" href="/">Privacy Policy</a>
+              <a class="privacy" href="#">Privacy Policy</a>
             </label>
           </div>
-
-          <button type="submit">Send</button>
+          <button class="modal-submit" type="submit">Send</button>
         </form>
       </div>
     </div>
