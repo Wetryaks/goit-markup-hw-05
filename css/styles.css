@@ -550,8 +550,7 @@ p.overlay {
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 0.04em;
-  text-align: center;
+  letter-spacing: 0.02em;
   color: #fff;
 }
 
@@ -572,7 +571,7 @@ p.overlay {
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   font-size: 12px;
   letter-spacing: 0.04em;
-  line-height: 2px;
+  line-height: 2;
   transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
