@@ -689,6 +689,10 @@ p.overlay {
   flex-direction: column;
 }
 
+.form-field {
+  margin-bottom: 8px;
+}
+
 .form-field label {
   font-size: 12px;
   color: #8e8f99;
@@ -828,8 +832,17 @@ textarea:focus {
   fill: #f4f4fd;
 }
 
-.policy-checkbox:checked + .policy-icon-svg {
+.policy-checkbox:checked + .policy-icon {
+  background-color: #404bbf;
+  border: none;
+}
+
+.policy-checkbox:checked + .policy-icon svg {
   fill: #f4f4fd;
+}
+
+.policy-icon svg {
+  fill: transparent;
 }
 
 .policy-label {
