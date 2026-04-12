@@ -549,6 +549,9 @@ p.overlay {
   color: #fff;
   margin-bottom: 16px;
   font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
 }
 
 .subscribe-form {
@@ -568,6 +571,7 @@ p.overlay {
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   font-size: 12px;
   letter-spacing: 0.04em;
+  line-height: 1.5;
   transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -651,19 +655,23 @@ p.overlay {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  fill: #2e2f42;
+  color: #2e2f42;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .modal-close:hover,
 .modal-close:focus {
   background-color: #404bbf;
-  fill: #fff;
+  color: #fff;
 }
 
 .modal-close:hover svg,
 .modal-close:focus svg {
   fill: #ffffff;
+}
+
+.modal-close-svg {
+  fill: currentColor;
 }
 
 .modal-title {
@@ -681,19 +689,15 @@ p.overlay {
   flex-direction: column;
 }
 
-.form-field:last-child {
-  margin-bottom: 16px;
-}
-
-.form-field {
-  margin-bottom: 8px;
-}
-
 .form-field label {
   font-size: 12px;
   color: #8e8f99;
   margin-bottom: 4px;
   display: block;
+}
+
+.comment-field {
+  margin-bottom: 16px;
 }
 
 .input-wrapper {
@@ -814,9 +818,17 @@ textarea:focus {
   margin-right: 8px;
 }
 
+.policy-icon-svg {
+  fill: transparent;
+}
+
 .policy-checkbox:checked + .policy-icon {
   background-color: #404bbf;
   border: none;
+  fill: #f4f4fd;
+}
+
+.policy-checkbox:checked + .policy-icon-svg {
   fill: #f4f4fd;
 }
 
