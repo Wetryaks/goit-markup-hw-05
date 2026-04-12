@@ -546,12 +546,13 @@ p.overlay {
 }
 
 .subscribe-text {
-  color: #fff;
   margin-bottom: 16px;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #fff;
 }
 
 .subscribe-form {
@@ -571,7 +572,7 @@ p.overlay {
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   font-size: 12px;
   letter-spacing: 0.04em;
-  line-height: 1.5;
+  line-height: 2px;
   transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -691,6 +692,11 @@ p.overlay {
 
 .form-field {
   margin-bottom: 8px;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: rgba(46, 47, 66, 0.4);
 }
 
 .form-field label {
@@ -700,7 +706,7 @@ p.overlay {
   display: block;
 }
 
-.comment-field {
+.form-field.comment-field {
   margin-bottom: 16px;
 }
 
@@ -748,6 +754,11 @@ textarea {
   border-radius: 4px;
   resize: none;
   outline: none;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.16667;
+  letter-spacing: 0.04em;
+  color: rgba(46, 47, 66, 0.4);
   transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
